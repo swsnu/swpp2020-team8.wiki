@@ -25,6 +25,9 @@ More Examples:
 - `test`: (adding missing tests, refactoring tests; no production code change)
 - `chore`: (updating grunt tasks etc; no production code change)
 
+<br />
+<br />
+
 ## Branch Rule : Git Flow (초큼 Simplified) 
 
 
