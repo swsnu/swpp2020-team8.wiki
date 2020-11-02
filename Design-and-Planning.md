@@ -264,69 +264,68 @@ All pages excluding *[Authorization Related]* pages described below include Ques
 ![adoor - Dependencies](https://user-images.githubusercontent.com/37523788/97774132-d526c980-1b98-11eb-8862-3407552c17e3.jpeg)
 
 ### Feature-task difficulties & sprint
-| Page                                                         | Feature                            | Tasks                         | Priority | Time(days) | Sprint | Assignees | Finished |
-| ------------------------------------------------------------ | ---------------------------------- | ----------------------------- | -------- | ---------- | ------ | --------- | -------- |
-| Authentication                                               | Sign Up                            | Write User Information        | Medium   | 1          | 2      | 규리      |          |
-| Provide Sample Questions Data                                | Medium                             | 1                             | 2        | 규리       |        |           |          |
-| Show Sample Questions                                        | Medium                             | 1                             | 2        | 규리       |        |           |          |
-| Pick Questions                                               | Medium                             | 1                             | 2        | 규리       |        |           |          |
-| Login                                                        | User Log In                        | Medium                        | 1        | 2          | 지나   |           |          |
-| Logout                                                       | User Log Out                       | Medium                        | 1        | 2          | 지나   |           |          |
-| Common                                                       |                                    | Pagination (Inifinite Scroll) | Medium   | 2          | 4      |           |          |
-| Post / Comment timestamp                                     | Medium                             | 1                             | 4        |            |        |           |          |
-| Header                                                       | Implement App Header               | Medium                        | 1        | 2          | 진선   |           |          |
-| QuestionListWidget                                           | Import Questions                   | High                          | ?        | 2-4        |        |           |          |
-| Implement QuestionListWidget                                 | Medium                             | 1                             | 2        | 진선       |        |           |          |
-| Schedule Questions                                           | High                               | ?                             | 2-4      |            |        |           |          |
-| Implement Question Recommendation Algorithm                  | High                               | ?                             | 3-5      |            |        |           |          |
-| View Recommended Questions                                   | High                               | ?                             | 2-5      |            |        |           |          |
-| Refresh & Get Random Questions                               | Medium                             | 2                             | 2-3      |            |        |           |          |
-| Fold / Unfold Widget                                         | Medium                             | 1                             | 2        |            |        |           |          |
-| Create New Question                                          | Medium                             | 2                             | 4        |            |        |           |          |
-| Go To Question Detail Page When Clicking On Question         | Medium                             | 1                             | 3-4      |            |        |           |          |
-| FriendListWidget                                             | View Friends List                  | High                          | 2        | 2-3        |        |           |          |
-| Implement FriendListWidget                                   | Medium                             | 1                             | 2        | 진선       |        |           |          |
-| Visit Friend's Page By Clicking On Profile                   | Medium                             | 1                             | 5        |            |        |           |          |
-| Main Page                                                    | [Friend, Anonymous, Question] Feed | Browse Answers By Friends     | High     | 2          | 3-4    |           |          |
-| Browse Answers By Anonymous                                  | Medium                             | 2                             | 3-4      |            |        |           |          |
-| View Question Feed                                           | Medium                             | 2                             | 3-4      |            |        |           |          |
-| Send Questions                                               | Medium                             | 2                             | 4        |            |        |           |          |
-| Write Answers to Selected Question                           | High                               | 2                             | 3-4      |            |        |           |          |
-| Create Post                                                  | Write Article                      | High                          | 1        | 3          |        |           |          |
-| Set Visibility of New Post                                   | Medium                             | 1                             | 3        |            |        |           |          |
-| User Feed                                                    | User Posts                         | View Posts of Page Owner      | High     | 2          | 4      |           |          |
-| View Profile of Page Owner                                   | High                               | 2                             | 4        |            |        |           |          |
-| Post Detail                                                  |                                    | View Question And Answer      | High     | 1          | 4      |           |          |
-| View Comments                                                | Medium                             | 1                             | 4        |            |        |           |          |
-| Like Post                                                    | Medium                             | 1                             | 4        |            |        |           |          |
-| Write Comment                                                | Medium                             | 1                             | 4        |            |        |           |          |
-| Write Comment Reply                                          | Low                                | 2                             | 4        |            |        |           |          |
-| Visit Author's Page By Clicking Icon                         | Medium                             | 1                             | 4        |            |        |           |          |
-| Edit Post                                                    | Medium                             | 1                             | 3-4      |            |        |           |          |
-| Delete Post                                                  | Medium                             | 1                             | 3        |            |        |           |          |
-| Question Detail                                              |                                    | View Current Question         | High     | 1          | 3-4    |           |          |
-| View Answers of Current Question                             | High                               | 1                             | 3-4      |            |        |           |          |
-| Show Friend Modal When Send Button Clicked                   | Medium                             | 1                             | 4        |            |        |           |          |
-| Send Current Question To Selected Friend                     | Medium                             | 2                             | 4        |            |        |           |          |
-| Show Input Area When Write Button Clicked                    | Medium                             | 1                             | 3        |            |        |           |          |
-| Post Answer to Current Question                              | Medium                             | 1                             | 3        |            |        |           |          |
-| My Page                                                      | Profile                            | View Profile Info             | Low      | 1          | 5      |           |          |
-| Friends                                                      | Manage Friends                     | Low                           | 2        | 5          |        |           |          |
-| Search Friend By Username                                    | Medium                             | 1                             | 5        |            |        |           |          |
-| Add Friend                                                   | High                               | 1                             | 4-5      |            |        |           |          |
-| Notification                                                 |                                    | View Friends Request          | High     | 1          | 5      |           |          |
-| View Response Request                                        | Medium                             | 2                             | 5        |            |        |           |          |
-| Reactions To My Posts                                        | Medium                             | 1                             | 4        |            |        |           |          |
-| Answers To Questions that I requested to friend              | Low                                | 2                             | 5        |            |        |           |          |
-| Click Friend Request => Go To Noti Page (Friend Request Tab Selected) | Low                                | 1                             | 5        |            |        |           |          |
-| Click Question Request => Go To Noti Page (Question Request Tab Selected) | Low                                | 1                             | 5        |            |        |           |          |
-| Click Reaction To My Post => Go To Post Detail Page          | Low                                | 1                             | 5        |            |        |           |          |
-| Click Answers To Questions I Requested => Go To Post Detail Page | Low                                | 1                             | 5        |            |        |           |          |
-| Notification Page                                            |                                    | View All Notifications        | High     | 2          | 3-5    |           |          |
-| View All Friends Request                                     | Medium                             | 1                             | 3-5      |            |        |           |          |
-| Respond to Friend Request                                    | Medium                             | 1                             | 3-5      |            |        |           |          |
-| View All Received Questions                                  | Medium                             | 1                             | 3-5      |            |        |           |          |
-
+| Page              | Feature                            | Tasks                                                                     | Priority | Time(days) | Sprint | Assignees | Finished |
+|-------------------|------------------------------------|---------------------------------------------------------------------------|----------|------------|--------|-----------|----------|
+| Authentication    | Sign Up                            | Write User Information                                                    | Medium   | 1          | 2      | 규리        |          |
+|                   |                                    | Provide Sample Questions Data                                             | Medium   | 1          | 2      | 규리        |          |
+|                   |                                    | Show Sample Questions                                                     | Medium   | 1          | 2      | 규리        |          |
+|                   |                                    | Pick Questions                                                            | Medium   | 1          | 2      | 규리        |          |
+|                   | Login                              | User Log In                                                               | Medium   | 1          | 2      | 지나        |          |
+|                   | Logout                             | User Log Out                                                              | Medium   | 1          | 2      | 지나        |          |
+| Common            |                                    | Pagination (Inifinite Scroll)                                             | Medium   | 2          | 4      |           |          |
+|                   |                                    | Post / Comment timestamp                                                  | Medium   | 1          | 4      |           |          |
+|                   | Header                             | Implement App Header                                                      | Medium   | 1          | 2      | 진선        |          |
+|                   | QuestionListWidget                 | Import Questions                                                          | High     | ?          | 2-4    |           |          |
+|                   |                                    | Implement QuestionListWidget                                              | Medium   | 1          | 2      | 진선        |          |
+|                   |                                    | Schedule Questions                                                        | High     | ?          | 2-4    |           |          |
+|                   |                                    | Implement Question Recommendation Algorithm                               | High     | ?          | 3-5    |           |          |
+|                   |                                    | View Recommended Questions                                                | High     | ?          | 2-5    |           |          |
+|                   |                                    | Refresh & Get Random Questions                                            | Medium   | 2          | 2-3    |           |          |
+|                   |                                    | Fold / Unfold Widget                                                      | Medium   | 1          | 2      |           |          |
+|                   |                                    | Create New Question                                                       | Medium   | 2          | 4      |           |          |
+|                   |                                    | Go To Question Detail Page When Clicking On Question                      | Medium   | 1          | 3-4    |           |          |
+|                   | FriendListWidget                   | View Friends List                                                         | High     | 2          | 2-3    |           |          |
+|                   |                                    | Implement FriendListWidget                                                | Medium   | 1          | 2      | 진선        |          |
+|                   |                                    | Visit Friend's Page By Clicking On Profile                                | Medium   | 1          | 5      |           |          |
+| Main Page         | [Friend, Anonymous, Question] Feed | Browse Answers By Friends                                                 | High     | 2          | 3-4    |           |          |
+|                   |                                    | Browse Answers By Anonymous                                               | Medium   | 2          | 3-4    |           |          |
+|                   |                                    | View Question Feed                                                        | Medium   | 2          | 3-4    |           |          |
+|                   |                                    | Send Questions                                                            | Medium   | 2          | 4      |           |          |
+|                   |                                    | Write Answers to Selected Question                                        | High     | 2          | 3-4    |           |          |
+|                   | Create Post                        | Write Article                                                             | High     | 1          | 3      |           |          |
+|                   |                                    | Set Visibility of New Post                                                | Medium   | 1          | 3      |           |          |
+| User Feed         | User Posts                         | View Posts of Page Owner                                                  | High     | 2          | 4      |           |          |
+|                   |                                    | View Profile of Page Owner                                                | High     | 2          | 4      |           |          |
+| Post Detail       |                                    | View Question And Answer                                                  | High     | 1          | 4      |           |          |
+|                   |                                    | View Comments                                                             | Medium   | 1          | 4      |           |          |
+|                   |                                    | Like Post                                                                 | Medium   | 1          | 4      |           |          |
+|                   |                                    | Write Comment                                                             | Medium   | 1          | 4      |           |          |
+|                   |                                    | Write Comment Reply                                                       | Low      | 2          | 4      |           |          |
+|                   |                                    | Visit Author's Page By Clicking Icon                                      | Medium   | 1          | 4      |           |          |
+|                   |                                    | Edit Post                                                                 | Medium   | 1          | 3-4    |           |          |
+|                   |                                    | Delete Post                                                               | Medium   | 1          | 3      |           |          |
+| Question Detail   |                                    | View Current Question                                                     | High     | 1          | 3-4    |           |          |
+|                   |                                    | View Answers of Current Question                                          | High     | 1          | 3-4    |           |          |
+|                   |                                    | Show Friend Modal When Send Button Clicked                                | Medium   | 1          | 4      |           |          |
+|                   |                                    | Send Current Question To Selected Friend                                  | Medium   | 2          | 4      |           |          |
+|                   |                                    | Show Input Area When Write Button Clicked                                 | Medium   | 1          | 3      |           |          |
+|                   |                                    | Post Answer to Current Question                                           | Medium   | 1          | 3      |           |          |
+| My Page           | Profile                            | View Profile Info                                                         | Low      | 1          | 5      |           |          |
+|                   | Friends                            | Manage Friends                                                            | Low      | 2          | 5      |           |          |
+|                   |                                    | Search Friend By Username                                                 | Medium   | 1          | 5      |           |          |
+|                   |                                    | Add Friend                                                                | High     | 1          | 4-5    |           |          |
+| Notification      |                                    | View Friends Request                                                      | High     | 1          | 5      |           |          |
+|                   |                                    | View Response Request                                                     | Medium   | 2          | 5      |           |          |
+|                   |                                    | Reactions To My Posts                                                     | Medium   | 1          | 4      |           |          |
+|                   |                                    | Answers To Questions that I requested to friend                           | Low      | 2          | 5      |           |          |
+|                   |                                    | Click Friend Request => Go To Noti Page (Friend Request Tab Selected)     | Low      | 1          | 5      |           |          |
+|                   |                                    | Click Question Request => Go To Noti Page (Question Request Tab Selected) | Low      | 1          | 5      |           |          |
+|                   |                                    | Click Reaction To My Post => Go To Post Detail Page                       | Low      | 1          | 5      |           |          |
+|                   |                                    | Click Answers To Questions I Requested => Go To Post Detail Page          | Low      | 1          | 5      |           |          |
+| Notification Page |                                    | View All Notifications                                                    | High     | 2          | 3-5    |           |          |
+|                   |                                    | View All Friends Request                                                  | Medium   | 1          | 3-5    |           |          |
+|                   |                                    | Respond to Friend Request                                                 | Medium   | 1          | 3-5    |           |          |
+|                   |                                    | View All Received Questions                                               | Medium   | 1          | 3-5    |           |          |
 ## Testing Plan
 In each sprint, every components and modules will be tested, with code coverage over 80%. The following frameworks will be used for testing:
 - React: Enzyme & Jest
