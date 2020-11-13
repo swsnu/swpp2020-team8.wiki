@@ -295,22 +295,22 @@ All pages excluding *[Authorization Related]* pages described below include Ques
 |                   | FriendListWidget                   | View Friends List                                                         | High     | 2          | 2-3    |           |          |
 |                   |                                    | Implement FriendListWidget                                                | Medium   | 1          | 2      | 진선        |          |
 |                   |                                    | Visit Friend's Page By Clicking On Profile                                | Medium   | 1          | 5      |           |          |
-| Main Page         | [Friend, Anonymous, Question] Feed | Browse Answers By Friends                                                 | High     | 2          | 3-4    |           |          |
-|                   |                                    | Browse Answers By Anonymous                                               | Medium   | 2          | 3-4    |           |          |
-|                   |                                    | View Question Feed                                                        | Medium   | 2          | 3-4    |           |          |
+| Main Page         | [Friend, Anonymous, Question] Feed | Browse Answers By Friends                                                 | High     | 2          | 3-4    | 규리       |          |
+|                   |                                    | Browse Answers By Anonymous                                               | Medium   | 2          | 3-4    | 지나       |          |
+|                   |                                    | View Question Feed                                                        | Medium   | 2          | 3-4    | 진선       |          |
 |                   |                                    | Send Questions                                                            | Medium   | 2          | 4      |           |          |
-|                   |                                    | Write Answers to Selected Question                                        | High     | 2          | 3-4    |           |          |
-|                   | Create Post                        | Write Article                                                             | High     | 1          | 3      |           |          |
-|                   |                                    | Set Visibility of New Post                                                | Medium   | 1          | 3      |           |          |
+|                   |                                    | Write Answers to Selected Question                                        | High     | 2          | 3-4    | 진선,규리     |          |
+|                   | Create Post                        | Write Article                                                             | High     | 1          | 3      | 지나,규리      |          |
+|                   |                                    | Set Visibility of New Post                                                | Medium   | 1          | 3      | 지나      |          |
 | User Feed         | User Posts                         | View Posts of Page Owner                                                  | High     | 2          | 4      |           |          |
 |                   |                                    | View Profile of Page Owner                                                | High     | 2          | 4      |           |          |
 | Post Detail       |                                    | View Question And Answer                                                  | High     | 1          | 4      |           |          |
-|                   |                                    | View Comments                                                             | Medium   | 1          | 4      |           |          |
-|                   |                                    | Like Post                                                                 | Medium   | 1          | 4      |           |          |
+|                   |                                    | View Comments                                                             | Medium   | 1          | 4      | 규리      |          |
+|                   |                                    | Like Post                                                                 | Medium   | 1          | 4      | 규리       |          |
 |                   |                                    | Write Comment                                                             | Medium   | 1          | 4      |           |          |
 |                   |                                    | Write Comment Reply                                                       | Low      | 2          | 4      |           |          |
 |                   |                                    | Visit Author's Page By Clicking Icon                                      | Medium   | 1          | 4      |           |          |
-|                   |                                    | Edit Post                                                                 | Medium   | 1          | 3-4    |           |          |
+|                   |                                    | Edit Post                                                                 | Medium   | 1          | 3-4    | 지나       |          |
 |                   |                                    | Delete Post                                                               | Medium   | 1          | 3      |           |          |
 | Question Detail   |                                    | View Current Question                                                     | High     | 1          | 3-4    |           |          |
 |                   |                                    | View Answers of Current Question                                          | High     | 1          | 3-4    |           |          |
