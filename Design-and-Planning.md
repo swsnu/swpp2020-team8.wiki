@@ -1,9 +1,8 @@
 ### Document Revision History
 
-```
-2020-10-31 [v1.0] initial version
-2020-11-13 [v1.1] update ER Diagram & Axios Design
-```
+2020-10-31 [v1.0](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/d25dbcd10758c8e98677976954ef4229e3388cc2) Initial version <br>
+2020-11-13 [v1.1](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/e8818a5c70571e6a22bc76ef5311119ecd56dcc1) Update ER Diagram & Axios Design
+
 
 
 ## System Architecture
