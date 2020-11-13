@@ -26,7 +26,6 @@
 | Model | API | GET | POST | PUT | DELETE |
 |-|-|-|-|-|-|
 | User | /api/user/signup/ | X | Create new user | X | X |
-|  | /api/user/select-questions/ | Get questions for sign up | X | X | X |
 |  | /api/user/login/ | X | Sign user in | X | X |
 |  | /api/user/logout/ | Sign out | X | X | X |
 |  | /api/user/:id/ | Get specified user | X | X | X |
