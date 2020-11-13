@@ -62,8 +62,8 @@
 ### UI Requirements(ver 0.1.0 updated from ver 0.0.2)
 [[Wireframe] Google Drive Link](https://drive.google.com/file/d/1C0SAtAyG47qAsEOV1IL_4khyx1OwPBfG/view?usp=sharing)
 <br/>
-[[All Pages] Google Drive Link](https://drive.google.com/drive/folders/1464GlR6Nh8CGBirXuSxqi2xZJHI5uO1a?usp=sharing)
-![adoor-ver-0 1 0](https://user-images.githubusercontent.com/37523788/97769844-9b8e9800-1b71-11eb-9ca8-7a1c3c113716.jpg)
+[[All Pages] Google Drive Link](https://drive.google.com/file/d/1gvpotiglRtFFp2NI3aUFTT6QaesZSErS/view?usp=sharing)
+![adoor-ver-0 1 0](https://user-images.githubusercontent.com/37523788/99067824-affd7680-25ee-11eb-906f-1a860c60e5a6.jpg)
 
 **Major update**
 -  remove the function of sharing settings(friends/anonymous) for custom question
