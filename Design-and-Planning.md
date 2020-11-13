@@ -26,10 +26,11 @@
 | Model | API | GET | POST | PUT | DELETE |
 |-|-|-|-|-|-|
 | User | /api/user/signup/ | X | Create new user | X | X |
-|  | /api/user/select-questions/ | Get questions for sign up | Submit selected questions at sign up | X | X |
+|  | /api/user/select-questions/ | Get questions for sign up | X | X | X |
 |  | /api/user/login/ | X | Sign user in | X | X |
 |  | /api/user/logout/ | Sign out | X | X | X |
 |  | /api/user/:id/ | Get specified user | X | X | X |
+|  | /api/user/:id/info/ | Get account info of specified user | Update info of specified user | X | X |
 | X | /api/user/search/:query/ | Get result of username search | X | X | X |
 | (Friendship) | /api/user/:id/friends/ | Get friend list for specified user | X | X | X |
 |  | /api/user/friendship/:friend_id/ | Get friendship status with specified user | Create new friendship with specified user | X | Delete friendship with specified user |
