@@ -281,16 +281,16 @@ All pages excluding *[Authorization Related]* pages described below include Ques
 |                   | Login                              | User Log In                                                               | Medium   | 1          | 2      | 지나        |          |
 |                   | Logout                             | User Log Out                                                              | Medium   | 1          | 2      | 지나        |          |
 | Common            |                                    | Pagination (Inifinite Scroll)                                             | Medium   | 2          | 4      |           |          |
-|                   |                                    | Post / Comment timestamp                                                  | Medium   | 1          | 4      |           |          |
+|                   |                                    | Post / Comment timestamp                                                  | Medium   | 1          | 4      |    규리       |          |
 |                   | Header                             | Implement App Header                                                      | Medium   | 1          | 2      | 진선        |          |
-|                   | QuestionListWidget                 | Import Questions                                                          | High     | ?          | 2-4    |           |          |
+|                   | QuestionListWidget                 | Import Questions                                                          | High     | ?          | 2-4    |    재원       |          |
 |                   |                                    | Implement QuestionListWidget                                              | Medium   | 1          | 2      | 진선        |          |
-|                   |                                    | Schedule Questions                                                        | High     | ?          | 2-4    |           |          |
+|                   |                                    | Schedule Questions                                                        | High     | ?          | 2-4    |     재원      |          |
 |                   |                                    | Implement Question Recommendation Algorithm                               | High     | ?          | 3-5    |           |          |
 |                   |                                    | View Recommended Questions                                                | High     | ?          | 2-5    |           |          |
-|                   |                                    | Refresh & Get Random Questions                                            | Medium   | 2          | 2-3    |           |          |
-|                   |                                    | Fold / Unfold Widget                                                      | Medium   | 1          | 2      |           |          |
-|                   |                                    | Create New Question                                                       | Medium   | 2          | 4      |           |          |
+|                   |                                    | Refresh & Get Random Questions                                            | Medium   | 2          | 2-3    |   진선        |          |
+|                   |                                    | Fold / Unfold Widget                                                      | Medium   | 1          | 2      |    진선       |          |
+|                   |                                    | Create New Question                                                       | Medium   | 2          | 4      |   진선        |          |
 |                   |                                    | Go To Question Detail Page When Clicking On Question                      | Medium   | 1          | 3-4    |           |          |
 |                   | FriendListWidget                   | View Friends List                                                         | High     | 2          | 2-3    |           |          |
 |                   |                                    | Implement FriendListWidget                                                | Medium   | 1          | 2      | 진선        |          |
