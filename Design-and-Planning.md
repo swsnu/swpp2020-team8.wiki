@@ -272,7 +272,7 @@ All pages excluding *[Authorization Related]* pages described below include Ques
 ![adoor - Dependencies](https://user-images.githubusercontent.com/37523788/97774132-d526c980-1b98-11eb-8862-3407552c17e3.jpeg)
 
 ### Feature-task difficulties & sprint
-| Page              | Feature                            | Tasks                                                                     | Priority | Time(days) | Sprint | Assignees | Finished |
+| Page              | Feature                            | Tasks                                                                     | Priority | Time(days) | Sprint | Assignees |  etc |
 |-------------------|------------------------------------|---------------------------------------------------------------------------|----------|------------|--------|-----------|----------|
 | Authentication    | Sign Up                            | Write User Information                                                    | Medium   | 1          | 2      | 규리        |          |
 |                   |                                    | Provide Sample Questions Data                                             | Medium   | 1          | 2      | 규리        |          |
