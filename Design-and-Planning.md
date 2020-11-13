@@ -38,17 +38,17 @@
 | Question | /api/feed/questions/:id/ | Get specified question | X | X | X |
 |  | /api/feed/questions/daily/ | Get daily question list | X | X | X |
 |  | /api/feed/questions/daily/:user_id/ | Get daily question list for specified user | X | X | X |
+|  | /api/feed/questions/custom-questions/ | X | Create new custom question | X | X |
+|  | /api/feed/questions/custom-questions/:id/ | Get specified custom question | X | Edit specified custom question | Delete specified custom question |
 | ResponseRequest | /api/feed/questions/request-response/ | X | Create new response request | X | X |
-| Feed | /api/feed/all/ | Get all feed list | X | X | X |
-|  | /api/feed/friend/ | Get friends feed  | X | X | X |
-|  | /api/feed/anonymous/ | Get anonymous feed | X | X | X |
-|  | /api/feed/:user_id/ | Get feed for specified user | X | X | X |
-| CustomQuestion | /api/feed/custom-questions/ | X | Create new custom question  | X | X |
-|  | /api/feed/custom-questions/:id/ | Get specified custom question | X | Edit custom question | Delete custom question |
 | Article | /api/feed/articles/ | X | Create new article | X | X |
 |  | /api/feed/articles/:id/ | Get specified article | X | Edit specified article | Delete specified article |
 | Response | /api/feed/responses/ | X | Create new response | X | X |
 |  | /api/feed/responses/:id/ | Get specified response | X | Edit specified response | Delete specified response |
+| Feed | /api/feed/all/ | Get all feed list | X | X | X |
+|  | /api/feed/friend/ | Get friends feed  | X | X | X |
+|  | /api/feed/anonymous/ | Get anonymous feed | X | X | X |
+|  | /api/feed/:user_id/ | Get feed for specified user | X | X | X |
 | Comment | /api/comments/ | X | Create new comment | X | X |
 |  | /api/comments/:id/ | X | X | X | Delete specified comment |
 | Like | /api/likes/ | X | Create new like | X | X |
@@ -57,7 +57,6 @@
 |  | /api/notifications/:id/ | X | X | Mark specified notification as read | X |
 |  | /api/notifications/friend-requests/ | Get notification list on friend requests | X | X | X |
 |  | /api/notifications/friend-requests/:recipient_id/ | X | X | X | Delete specified notification on friend request |
-|  | /api/notifications/response-requests/ | Get notification list on response requests | X | X | X |
 
 ## Frontend
 ### UI Requirements(ver 0.1.0 updated from ver 0.0.2)
