@@ -12,8 +12,8 @@
 ## Backend
 
 ### Model ER-Diagram
-[[Model ER-Diagram] Google Drive Link](https://drive.google.com/file/d/160A1LqTwZ8FsJzhXqX4q9L75Qzg3fmCw/view?usp=sharing)
-![adoor - Backend](https://user-images.githubusercontent.com/37523788/97774043-09e65100-1b98-11eb-8355-76057d24d88b.jpeg)
+[[Model ER-Diagram] Google Drive Link](https://drive.google.com/file/d/1qUJU9WcBaU-t35y7eP4IaLtngah_IR5I/view?usp=sharing)
+![adoor - Backend Refactored ver](https://user-images.githubusercontent.com/37523788/99067263-bd663100-25ed-11eb-8f5e-7270baa53d35.jpeg)
 
 ### Backend API
 | Model | API | GET | POST | PUT | DELETE |
