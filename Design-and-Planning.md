@@ -1,3 +1,11 @@
+### Document Revision History
+
+```
+2020-10-31 [v1.0] initial version
+2020-11-13 [v1.1] update ER Diagram & Axios Design
+```
+
+
 ## System Architecture
 
 ![System Architecture](https://user-images.githubusercontent.com/42240753/97543075-11c4ba80-1a0b-11eb-968d-bfd4e5bb034c.png)
