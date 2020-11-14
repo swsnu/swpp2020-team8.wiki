@@ -260,8 +260,7 @@ All pages excluding *[Authorization Related]* pages described below include Ques
 
 ### Axios Design
 [[Axios Design] Google Drive Link](https://drive.google.com/file/d/1zpKaSuPtZgA0D--9BrSWGZcZByiw9cj3/view?usp=sharing)
-![adoor - axios](https://user-images.githubusercontent.com/37523788/99140673-251c8a80-2687-11eb-9ec3-60246d073ac1.jpeg)
-
+![adoor - axios (1)](https://user-images.githubusercontent.com/37523788/99140740-d0c5da80-2687-11eb-91bd-c61260ecb70e.jpeg)
 
 ## Implementation Plan
 ### Project Development Dependencies
