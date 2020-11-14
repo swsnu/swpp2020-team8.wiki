@@ -2,7 +2,7 @@
 
 2020-10-31 [v1.0](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/d25dbcd10758c8e98677976954ef4229e3388cc2) Initial version <br>
 2020-11-13 [v1.1](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/e8818a5c70571e6a22bc76ef5311119ecd56dcc1) Update ER Diagram & Axios Design <br>
-2020-11-13 [v1.2](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/bcd9c191cfd007d34b3937c939137fcee1f1e83c) Update Backend API
+2020-11-14 [v1.2](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/bcd9c191cfd007d34b3937c939137fcee1f1e83c) Update Backend API & Axios Design <br>
 
 
 ## System Architecture
@@ -25,7 +25,7 @@
 ### Backend API
 | Model | API | GET | POST | PUT | DELETE |
 |-|-|-|-|-|-|
-| User | /api/user/signup/ | X | Create new user | X | X |
+| User | api/user/:id/info | X | Create new user | X | X |
 |  | /api/user/login/ | X | Sign user in | X | X |
 |  | /api/user/logout/ | Sign out | X | X | X |
 |  | /api/user/:id/ | Get specified user | X | X | X |
@@ -259,9 +259,8 @@ All pages excluding *[Authorization Related]* pages described below include Ques
 
 
 ### Axios Design
-[[Axios Design] Google Drive Link](https://drive.google.com/file/d/1OIlkyB-qb2ZXBtUfFb15BrkR5tQUEYYJ/view?usp=sharing)
-![adoor - axios](https://user-images.githubusercontent.com/47528556/99067277-c48d3f00-25ed-11eb-9003-d9e43660fa5a.jpeg)
-
+[[Axios Design] Google Drive Link](https://drive.google.com/file/d/1zpKaSuPtZgA0D--9BrSWGZcZByiw9cj3/view?usp=sharing)
+![adoor - axios](https://user-images.githubusercontent.com/37523788/99140673-251c8a80-2687-11eb-9ec3-60246d073ac1.jpeg)
 
 
 ## Implementation Plan
