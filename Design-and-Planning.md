@@ -39,7 +39,8 @@
 |  | /api/feed/questions/daily/:user_id/ | Get daily question list for specified user | X | X | X |
 |  | /api/feed/questions/custom-questions/ | X | Create new custom question | X | X |
 |  | /api/feed/questions/custom-questions/:id/ | Get specified custom question | X | Edit specified custom question | Delete specified custom question |
-| ResponseRequest | /api/feed/questions/request-response/ | X | Create new response request | X | X |
+| ResponseRequest | /api/feed/questions/:qusetion_id/request-response/| Get response request list of selected question | X | X | X |
+|  | /api/feed/questions/:qusetion_id/request-response/:recipient_id | X | Create new response request | (PATCH) Update 'responded' of specified response request | Delete specified response request |
 | Article | /api/feed/articles/ | X | Create new article | X | X |
 |  | /api/feed/articles/:id/ | Get specified article | X | Edit specified article | Delete specified article |
 | Response | /api/feed/responses/ | X | Create new response | X | X |
