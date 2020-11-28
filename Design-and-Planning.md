@@ -26,22 +26,29 @@
 ### Backend API
 | Model | API | GET | POST | PUT | DELETE |
 |-|-|-|-|-|-|
-| User | api/user/:id/info | X | Create new user | X | X |
-|  | /api/user/login/ | X | Sign user in | X | X |
-|  | /api/user/logout/ | Sign out | X | X | X |
+| User | /api/user/ | Get user list | X | X | X |
+|  | /api/user/:id/info | X | Create new user | X | X |
 |  | /api/user/:id/ | Get specified user | X | X | X |
 |  | /api/user/:id/info/ | Get account info of specified user | Update info of specified user | X | X |
-| X | /api/user/search/:query/ | Get result of username search | X | X | X |
-| (Friendship) | /api/user/:id/friends/ | Get friend list for specified user | X | X | X |
-|  | /api/user/friendship/:friend_id/ | Get friendship status with specified user | Create new friendship with specified user | X | Delete friendship with specified user |
-| (FriendRequest) | /api/user/friend-requests/:recipient_id/ | Get specified friend request | Create new friend request from actor to recipient | X | X |
-| Question | /api/feed/questions/:id/ | Get specified question | X | X | X |
+|  | /api/user/search/:query/ | Get result of username search | X | X | X |
+|  | /api/user/login/ | X | Sign user in | X | X |
+|  | /api/user/signup/ | X | Sign user up | X | X |
+|  | /api/user/select-questions/ | Get sign up question list for user | X | X | X |
+| FriendRequest | /api/user/friend-requests/ | Get sent friend request list | Create new friend request from actor to recipient | X | X |
+|  | /api/user/friend-requests/:recipient_id/ | X | X | X | Delete friend request from actor to recipient |
+|  | /api/user/friend-requests/:recipient_id/respond/ | X | X | Accept or Reject friend request from actor to recipient | X |
+|  | /api/user/friend-requests/:recipient_id/respond/ | X | X | Accept or Reject friend request from actor to recipient | X |
+| Question | /api/feed/questions/ | Get question list | X | X | X |
 |  | /api/feed/questions/daily/ | Get daily question list | X | X | X |
-|  | /api/feed/questions/daily/:user_id/ | Get daily question list for specified user | X | X | X |
+|  | /api/feed/questions/daily/recommended/ | Get daily recommended question list | X | X | X |
+|  | /api/feed/questions/:id/ | Get specified question | X | X | X |
+|  | /api/feed/questions/:id/friend/ | Get specified response in friend feed | X | X | X |
+|  | /api/feed/questions/:id/anonymous/ | Get specified response in anonymous feed | X | X | X |
 |  | /api/feed/questions/custom-questions/ | X | Create new custom question | X | X |
 |  | /api/feed/questions/custom-questions/:id/ | Get specified custom question | X | Edit specified custom question | Delete specified custom question |
-| ResponseRequest | /api/feed/questions/:qusetion_id/request-response/| Get response request list of selected question | X | X | X |
-|  | /api/feed/questions/:qusetion_id/request-response/:recipient_id | X | Create new response request | (PATCH) Update 'responded' of specified response request | Delete specified response request |
+| ResponseRequest | /api/feed/questions/response-request/| X | Post (send) response request | X | X |
+|  | /api/feed/questions/:qusetion_id/response-request/:recipient_id | X | X | X | Delete specified response request |
+|  | /api/feed/questions/:qusetion_id/response-request/ | Get resopnse request for specified question | X | X | X |
 | Article | /api/feed/articles/ | X | Create new article | X | X |
 |  | /api/feed/articles/:id/ | Get specified article | X | Edit specified article | Delete specified article |
 | Response | /api/feed/responses/ | X | Create new response | X | X |
@@ -49,7 +56,7 @@
 | Feed | /api/feed/all/ | Get all feed list | X | X | X |
 |  | /api/feed/friend/ | Get friends feed  | X | X | X |
 |  | /api/feed/anonymous/ | Get anonymous feed | X | X | X |
-|  | /api/feed/:user_id/ | Get feed for specified user | X | X | X |
+|  | /api/feed/user/:id/ | Get feed for specified user | X | X | X |
 | Comment | /api/comments/ | X | Create new comment | X | X |
 |  | /api/comments/:id/ | X | X | X | Delete specified comment |
 | Like | /api/likes/ | X | Create new like | X | X |
