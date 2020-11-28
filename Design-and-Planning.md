@@ -32,14 +32,24 @@
 |  | /api/user/:id/info | X | Create new user | X | X |
 |  | /api/user/:id/ | Get specified user | X | X | X |
 |  | /api/user/:id/info/ | Get account info of specified user | Update info of specified user | X | X |
+|  | /api/user/me/ | Get current user profile detail | X | X | X |
+|  | /api/user/token/ | Get token for user | X | X | X |
+|  | /api/user/token/refresh/ | Refresh token for user | X | X | X |
+|  | /api/user/token/verify/ | Verify token for user | X | X | X |
 |  | /api/user/search/:query/ | Get result of username search | X | X | X |
 |  | /api/user/login/ | X | Sign user in | X | X |
 |  | /api/user/signup/ | X | Sign user up | X | X |
 |  | /api/user/select-questions/ | Get sign up question list for user | X | X | X |
+|  | /api/user/me/friends/ | Get friend list for user | X | X | X |
+|  | /api/user/friend/:friend_id/ | X | X | X | Delete friend for user |
 | FriendRequest | /api/user/friend-requests/ | Get sent friend request list | Create new friend request from actor to recipient | X | X |
 |  | /api/user/friend-requests/:recipient_id/ | X | X | X | Delete friend request from actor to recipient |
 |  | /api/user/friend-requests/:recipient_id/respond/ | X | X | Accept or Reject friend request from actor to recipient | X |
 |  | /api/user/friend-requests/:recipient_id/respond/ | X | X | Accept or Reject friend request from actor to recipient | X |
+| Feed | /api/feed/all/ | Get all feed list | X | X | X |
+|  | /api/feed/friend/ | Get friends feed  | X | X | X |
+|  | /api/feed/anonymous/ | Get anonymous feed | X | X | X |
+|  | /api/feed/user/:id/ | Get feed for specified user | X | X | X |
 | Question | /api/feed/questions/ | Get question list | X | X | X |
 |  | /api/feed/questions/daily/ | Get daily question list | X | X | X |
 |  | /api/feed/questions/daily/recommended/ | Get daily recommended question list | X | X | X |
@@ -55,18 +65,12 @@
 |  | /api/feed/articles/:id/ | Get specified article | X | Edit specified article | Delete specified article |
 | Response | /api/feed/responses/ | X | Create new response | X | X |
 |  | /api/feed/responses/:id/ | Get specified response | X | Edit specified response | Delete specified response |
-| Feed | /api/feed/all/ | Get all feed list | X | X | X |
-|  | /api/feed/friend/ | Get friends feed  | X | X | X |
-|  | /api/feed/anonymous/ | Get anonymous feed | X | X | X |
-|  | /api/feed/user/:id/ | Get feed for specified user | X | X | X |
 | Comment | /api/comments/ | X | Create new comment | X | X |
 |  | /api/comments/:id/ | X | X | X | Delete specified comment |
 | Like | /api/likes/ | X | Create new like | X | X |
 |  | /api/likes/:id/ | X | X | X | Delete specified like |
 | Notification | /api/notifications/ | Get notification list | X | Mark all notifications as read | X |
 |  | /api/notifications/:id/ | X | X | Mark specified notification as read | X |
-|  | /api/notifications/friend-requests/ | Get notification list on friend requests | X | X | X |
-|  | /api/notifications/friend-requests/:recipient_id/ | X | X | X | Delete specified notification on friend request |
 
 ## Frontend
 ### UI Requirements(ver 0.1.0 updated from ver 0.0.2)
