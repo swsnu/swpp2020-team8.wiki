@@ -4,7 +4,8 @@
 2020-11-13 [v1.1](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/e8818a5c70571e6a22bc76ef5311119ecd56dcc1) Update ER Diagram & Axios Design <br>
 2020-11-14 [v1.2](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/62e7bd0419b0268cda134bdec11fe683045c36e8) Update Backend API & Axios Design <br>
 2020-11-23 [v1.3](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/cfeb5889ac4624a664225827ef8af404a97c72df) Update Backend API(ResponseRequest) <br>
-2020-11-28 [v1.4](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/e42074b87feeb63ff87883ba637651d4ba557f12) Update Backend API(Overall)
+2020-11-28 [v1.4](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/e42074b87feeb63ff87883ba637651d4ba557f12) Update Backend API(Overall) <br>
+2020-11-28 [v1.5](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/b63724e207bddcdb531f6d5b71d9f0397b9b17bb) Update Feature-task difficulties & sprint <br>
 
 
 ## System Architecture
