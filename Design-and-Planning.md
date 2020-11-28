@@ -6,6 +6,7 @@
 2020-11-23 [v1.3](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/cfeb5889ac4624a664225827ef8af404a97c72df) Update Backend API(ResponseRequest) <br>
 2020-11-28 [v1.4](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/e42074b87feeb63ff87883ba637651d4ba557f12) Update Backend API(Overall) <br>
 2020-11-28 [v1.5](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/b63724e207bddcdb531f6d5b71d9f0397b9b17bb) Update Feature-task difficulties & sprint <br>
+2020-11-28 [v1.6](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/2acb3078dbb46ea29098367da92fb52c2a038302) Update Backend API(FriendRequest, ResponseRequest, Notification, User)
 
 
 ## System Architecture
