@@ -7,7 +7,7 @@
 2020-11-28 [v1.4](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/e42074b87feeb63ff87883ba637651d4ba557f12) Update Backend API(Overall) <br>
 2020-11-28 [v1.5](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/b63724e207bddcdb531f6d5b71d9f0397b9b17bb) Update Feature-task difficulties & sprint <br>
 2020-11-28 [v1.6](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/2acb3078dbb46ea29098367da92fb52c2a038302) Update Backend API(FriendRequest, ResponseRequest, Notification, User)  
-2020-11-30 [v1.7](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/2acb3078dbb46ea29098367da92fb52c2a038302) Update Backend API(ResponseRequest, User, System Architecture)
+2020-11-30 [v1.7](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/2acb3078dbb46ea29098367da92fb52c2a038302) Update Backend API(ResponseRequest, User, System Architecture, Testing Plan)
 
 
 ## System Architecture
@@ -346,15 +346,16 @@ All pages excluding *[Authorization Related]* pages described below include Ques
 |                   |                                    | View All Friends Request                                                  | Medium   | 1          | 3-5    |   진선        |          |
 |                   |                                    | Respond to Friend Request                                                 | Medium   | 1          | 3-5    |     진선      |          |
 |                   |                                    | View All Received Questions                                               | Medium   | 1          | 3-5    |     진선      |          |
+
 ## Testing Plan
 In each sprint, every components and modules will be tested, with code coverage over 80%. The following frameworks will be used for testing:
 - React: Enzyme & Jest
 - Django: Python unit test
 
-We will also leverage E2E testing(functional testing) to test that the whole system is working properly, from client-side to server-side. This will be done in the final sprint using the following frameworks: 
-- React : Cypress 
-- Django : Python test
-
 Also, in sprint 4, we will start to use Integration testing to test that desired changes occur in the UI when events are fired. All required properties of a particular component should properly pass to the descendant component. These are the frameworks to be utilized: 
 - React & Redux : jest, enzyme 
-- Django : Python test
+- Django : Python test, Django-test-plus
+
+We will also leverage E2E testing(functional testing) and load testing tools to verify system-wide behaviors, from client-side to server-side. This will be done in the final sprint using the following frameworks: 
+- Django : Locust
+
