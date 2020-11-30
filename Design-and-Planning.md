@@ -13,7 +13,7 @@
 
 ## System Architecture
 
-![System Architecture](https://user-images.githubusercontent.com/42240753/100621480-13afcf80-3363-11eb-8c25-8cf0c6311253.png)
+![System Architecture](https://user-images.githubusercontent.com/42240753/100621863-891ba000-3363-11eb-9a7f-b5240918ebf3.png)
 
 - **Frontend**
   - React.js: frontend library
