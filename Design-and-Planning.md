@@ -8,11 +8,12 @@
 2020-11-28 [v1.5](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/b63724e207bddcdb531f6d5b71d9f0397b9b17bb) Update Feature-task difficulties & sprint <br>
 2020-11-28 [v1.6](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/2acb3078dbb46ea29098367da92fb52c2a038302) Update Backend API(FriendRequest, ResponseRequest, Notification, User)  
 2020-11-30 [v1.7](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/2acb3078dbb46ea29098367da92fb52c2a038302) Update Backend API(ResponseRequest, User, System Architecture, Testing Plan)
+2020-11-30 [v1.8]() Update System Architecture
 
 
 ## System Architecture
 
-![System Architecture](https://user-images.githubusercontent.com/42240753/97543075-11c4ba80-1a0b-11eb-968d-bfd4e5bb034c.png)
+![System Architecture](https://user-images.githubusercontent.com/42240753/100621480-13afcf80-3363-11eb-8c25-8cf0c6311253.png)
 
 - **Frontend**
   - React.js: frontend library
