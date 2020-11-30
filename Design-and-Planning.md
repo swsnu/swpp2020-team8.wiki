@@ -7,6 +7,7 @@
 2020-11-28 [v1.4](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/e42074b87feeb63ff87883ba637651d4ba557f12) Update Backend API(Overall) <br>
 2020-11-28 [v1.5](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/b63724e207bddcdb531f6d5b71d9f0397b9b17bb) Update Feature-task difficulties & sprint <br>
 2020-11-28 [v1.6](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/2acb3078dbb46ea29098367da92fb52c2a038302) Update Backend API(FriendRequest, ResponseRequest, Notification, User)
+2020-11-30 [v1.7](https://github.com/swsnu/swpp2020-team8/wiki/Design-and-Planning/2acb3078dbb46ea29098367da92fb52c2a038302) Update Backend API(ResponseRequest, User, System Architecture)
 
 
 ## System Architecture
@@ -18,7 +19,7 @@
   - Redux: state management
 - **Backend**
   - Django
-  - MySQL: RDB
+  - Postgresql: database
 
 ## Backend
 
@@ -30,18 +31,16 @@
 | Model | API | GET | POST | PUT | DELETE |
 |-|-|-|-|-|-|
 | User | /api/user/ | Get user list | X | X | X |
-|  | /api/user/:id/info | X | Create new user | X | X |
 |  | /api/user/:id/ | Get specified user | X | X | X |
-|  | /api/user/:id/info/ | Get account info of specified user | Update info of specified user | X | X |
-|  | /api/user/me/ | Get current user profile detail | X | X | X |
 |  | /api/user/token/ | Get token for user | X | X | X |
 |  | /api/user/token/refresh/ | Refresh token for user | X | X | X |
 |  | /api/user/token/verify/ | Verify token for user | X | X | X |
-|  | /api/user/search/:query/ | Get result of username search | X | X | X |
 |  | /api/user/login/ | X | Sign user in | X | X |
-|  | /api/user/signup/ | X | Sign user up | X | X |
+|  | /api/user/signup/ | X | Create new user | X | X |
 |  | /api/user/select-questions/ | Get sign up question list for user | X | X | X |
+|  | /api/user/me/ | Get current user profile detail | Update current user info (including sign up questions) | X | X |
 |  | /api/user/me/friends/ | Get friend list for user | X | X | X |
+|  | /api/user/search/:query/ | Get result of username search | X | X | X |
 |  | /api/user/friend/:friend_id/ | X | X | X | Delete friend for user |
 | FriendRequest | /api/user/friend-requests/ | Get sent friend request list | Create new friend request from actor to recipient | X | X |
 |  | /api/user/friend-requests/:recipient_id/ | X | X | X | Delete friend request from actor to recipient |
@@ -60,8 +59,8 @@
 |  | /api/feed/questions/custom-questions/ | X | Create new custom question | X | X |
 |  | /api/feed/questions/custom-questions/:id/ | Get specified custom question | X | Edit specified custom question | Delete specified custom question |
 | ResponseRequest | /api/feed/questions/response-request/| X | Post (send) response request | X | X |
-|  | /api/feed/questions/:qusetion_id/response-request/:recipient_id | X | X | X | Delete specified response request |
-|  | /api/feed/questions/:qusetion_id/response-request/ | Get resopnse request for specified question | X | X | X |
+|  | /api/feed/questions/:question_id/response-request/:recipient_id | X | X | X | Delete specified response request |
+|  | /api/feed/questions/:question_id/response-request/ | Get response request for specified question | X | X | X |
 | Article | /api/feed/articles/ | X | Create new article | X | X |
 |  | /api/feed/articles/:id/ | Get specified article | X | Edit specified article | Delete specified article |
 | Response | /api/feed/responses/ | X | Create new response | X | X |
