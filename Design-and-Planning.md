@@ -349,11 +349,11 @@ All pages excluding *[Authorization Related]* pages described below include Ques
 
 ## Testing Plan
 In each sprint, every components and modules will be tested, with code coverage over 80%. The following frameworks will be used for testing:
-- React: Enzyme & Jest
+- React: Enzyme, Jest. 
 - Django: Python unit test
 
 Also, in sprint 4, we will start to use Integration testing to test that desired changes occur in the UI when events are fired. All required properties of a particular component should properly pass to the descendant component. These are the frameworks to be utilized: 
-- React & Redux : jest, enzyme 
+- React & Redux : Enzyme, Jest.  
 - Django : Python test, Django-test-plus
 
 We will also leverage E2E testing(functional testing) and load testing tools to verify system-wide behaviors, from client-side to server-side. This will be done in the final sprint using the following frameworks: 
