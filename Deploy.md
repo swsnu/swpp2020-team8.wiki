@@ -62,6 +62,7 @@ sudo systemctl status nginx
 ```
 
 ### Docker
+[How to Deploy Django REST Framework and React-Redux application with Docker](https://medium.com/swlh/how-to-deploy-django-rest-framework-and-react-redux-application-with-docker-fa902a611abf)
 - backend/Dockerfile
 - frontend/Dockerfile
 - webserver/nginx-proxy.conf
