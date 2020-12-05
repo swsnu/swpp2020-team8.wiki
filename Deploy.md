@@ -1,14 +1,79 @@
 ## Tips
+### EC2 Settings
+```
+// install virtualenv
+sudo apt-get update
+sudo apt install python3-pip
+sudo pip3 install virtualenv
+sudo apt install python3.7
+sudo apt-get install python3.7-dev
+sudo apt-get install python-dev libmysqlclient-dev
+sudo apt-get install libpq-dev
+// Install React
+sudo apt-get install npm
+sudo npm cache clean -f
+sudo npm install -g n
+sudo n stable # updating nodejs to newer version
+sudo apt-get install npm
+sudo npm install -g yarn
+sudo chown -R $USER:$GROUP ~/.npm
+sudo chown -R $USER:$GROUP ~/.config
+sudo npm install -g create-react-app
+```
+- virtualenv install
+`python manage.py check --deploy`
+- settings.py
+`DEBUG`, `ALLOWED_HOSTS`
+
 ### ssh
 ```bash
 chmod 400 /Users/jinsun/Desktop/adoor.pem 
-ssh -i /Users/jinsun/Desktop/adoor.pem ubuntu@ec2-54-84-211-34.compute-1.amazonaws.com
+ssh -i /Users/jinsun/Desktop/adoor.pem ubuntu@ec2-54-209-227-60.compute-1.amazonaws.com
 ```
 
+### uwsgi
+`wsgi.py` env 세팅
+```
+pip install uwsgi
+```
 ```
 uwsgi --http :8000 -H /home/ubuntu/swpp2020-team8/backend/adoorback/swpp-env --wsgi-file /home/ubuntu/swpp2020-team8/backend/adoorback/adoorback/wsgi.py
 ```
 
+### nginx
+```
+sudo apt install nginx
+npm run build --prod
+```
+
+### https
+```
+/etc/letsencrypt/live/adoor.world/fullchain.pem
+/etc/letsencrypt/live/adoor.world/privkey.pem
+```
+
+```
+sudo ln -s /etc/nginx/sites-available/frontend.conf /etc/nginx/sites-enabled/frontend.conf
+sudo nginx -t
+sudo systemctl restart nginx
+sudo systemctl stop nginx
+sudo systemctl start nginx
+sudo systemctl status nginx
+```
+
+### Docker
+- backend/Dockerfile
+- frontend/Dockerfile
+- webserver/nginx-proxy.conf
+- docker-compose.yml
+- `sudo docker-compose up`
+
+### django sercret key
+[django secret key](https://wayhome25.github.io/django/2017/07/11/django-settings-secret-key/)
+
+
+### Deploying Django 
+[Deploying Django + Python 3 + PostgreSQL to AWS Elastic Beanstalk](https://realpython.com/deploying-a-django-app-and-postgresql-to-aws-elastic-beanstalk/)
 ## References
 ### Deploy 
 - [3 ways to deploy a Django backend with a React Frontend](https://mattsegal.dev/django-spa-infrastructure.html)
