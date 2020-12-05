@@ -1,4 +1,15 @@
-# References
+## Tips
+### ssh
+```bash
+chmod 400 /Users/jinsun/Desktop/adoor.pem 
+ssh -i /Users/jinsun/Desktop/adoor.pem ubuntu@ec2-54-84-211-34.compute-1.amazonaws.com
+```
+
+```
+uwsgi --http :8000 -H /home/ubuntu/swpp2020-team8/backend/adoorback/swpp-env --wsgi-file /home/ubuntu/swpp2020-team8/backend/adoorback/adoorback/wsgi.py
+```
+
+## References
 ### Deploy 
 - [3 ways to deploy a Django backend with a React Frontend](https://mattsegal.dev/django-spa-infrastructure.html)
 - [[stackoverflow] ecommendation on deploying a heavy Django + React.js web-application](https://stackoverflow.com/questions/59440789/recommendation-on-deploying-a-heavy-django-react-js-web-application)
