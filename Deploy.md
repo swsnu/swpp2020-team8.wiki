@@ -40,11 +40,93 @@ pip install uwsgi
 uwsgi --http :8000 -H /home/ubuntu/adoor_env --wsgi-file /home/ubuntu/swpp2020-team8/backend/adoorback/adoorback/wsgi.py
 ```
 
+uwsgi.ini
+```
+[uwsgi]
+chdir = /home/ubuntu/swpp2020-team8/backend/adoorback/
+module = adoorback.wsgi:application
+home = /home/ubuntu/adoor_env
+socket = 127.0.0.1:8000
+master = true
+vacuum = true
+pidfile = /tmp/adoorback.pid
+logto = /tmp/uwsgi.log                      
+```
+
+- uwsgi.service
+```
+[Unit]
+Description=uWSGI Emperor service
+After=syslog.target
+
+[Service]
+# ExecStart: uwsgi가 설치된 절대경로와 옵션으로 입력할 ini 파일의 절대경로에 주의하며 적자.
+ExecStart=/home/ubuntu/adoor_env/bin/uwsgi --ini /home/ubuntu/swpp2020-team8/backend/adoorback/.config/uwsgi.ini
+
+Restart=always
+KillSignal=SIGQUIT
+Type=notify
+StandardError=syslog
+NotifyAccess=all
+
+[Install]
+WantedBy=multi-user.target
+```
+- 서비스 파일 복사 및 시스템 재시작 시 자동으로 백그라운드에서 실행되도록 [참고](https://lhy.kr/ec2-ubuntu-deploy)
+```
+sudo cp -f /home/ubuntu/swpp2020-team8/backend/adoorback/.config/uwsgi.service /etc/systemd/system/uwsgi.service
+sudo systemctl daemon-reload
+sudo systemctl enable uwsgi
+```
+- log
+`/tmp/uwsgi.log`
+
+- /etc/nginx/sites-available/default.conf
+```
+server {
+  listen 80;
+
+  location / {
+    root /home/ubuntu/swpp2020-team8/frontend/build;
+    index index.html index.htm;
+    try_files $uri $uri/ /index.html;
+  }
+  location /api {
+    proxy_pass http://localhost:8000/api;
+  }
+}
+
+server {
+  listen 80;
+
+  location = /favicon.ico { access_log off; log_not_found off; }
+  location /static/ {
+    root /home/ubuntu/swpp2020-team8/backend/adoorback;
+  }
+
+  location / {
+    uwsgi_pass 127.0.0.1:8000;
+    include uwsgi_params;
+  }
+}
+```
+
+`sudo rm /etc/nginx/sites-enabled/default.conf`
+
+`sudo ln -s /etc/nginx/sites-available/default.conf /etc/nginx/sites-enabled/default.conf`
+
+`sudo nginx -t`
+
+`sudo systemctl restart uwsgi nginx`
+`systemctl status nginx.service`
+
 ### nginx
 ```
 sudo apt install nginx
 npm run build --prod
 ```
+`/etc/nginx/sites-available/frontend.conf`
+
 ### npm permission
 ```
 sudo chown -R $USER:$GROUP ~/.npm
@@ -54,6 +136,49 @@ sudo chown -R $USER:$GROUP ~/.config
 ```
 /etc/letsencrypt/live/adoor.world/fullchain.pem
 /etc/letsencrypt/live/adoor.world/privkey.pem
+```
+
+`default.conf`
+```
+server {
+  server_name adoor.world
+  listen 80;
+  location / {
+    return 301 https://$server_name$request_uri;
+  }
+}
+
+server {
+  server_name adoor.world
+  listen 443 ssl http2;
+  ssl on;
+  ssl_certificate /etc/letsencrypt/live/adoor.world/fullchain.pem;
+  ssl_certificate_key /etc/letsencrypt/live/adoor.world/privkey.pem;
+
+  location / {
+    root /home/ubuntu/swpp2020-team8/frontend/build;
+    index index.html index.htm;
+    try_files $uri $uri/ /index.html;
+  }
+  location /api {
+    proxy_pass http://localhost:8000/api;
+  }
+}
+
+server {
+  listen 80;
+
+  location = /favicon.ico { access_log off; log_not_found off; }
+  location /static/ {
+    root /home/ubuntu/swpp2020-team8/backend/adoorback;
+  }
+
+  location / {
+    uwsgi_pass 127.0.0.1:8000;
+    include uwsgi_params;
+  }
+}
+
 ```
 
 ```
