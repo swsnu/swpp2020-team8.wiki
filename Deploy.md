@@ -27,8 +27,8 @@ sudo npm install -g create-react-app
 
 ### ssh
 ```bash
-chmod 400 /Users/jinsun/Desktop/adoor.pem 
-ssh -i /Users/jinsun/Desktop/adoor.pem ubuntu@ec2-54-209-227-60.compute-1.amazonaws.com
+chmod 400 /Users/jinsun/Desktop/adoor2020.pem 
+ssh -i /Users/jinsun/Desktop/adoor2020.pem ubuntu@ec2-54-237-96-51.compute-1.amazonaws.com
 ```
 
 ### uwsgi
