@@ -45,7 +45,11 @@ uwsgi --http :8000 -H /home/ubuntu/swpp2020-team8/backend/adoorback/swpp-env --w
 sudo apt install nginx
 npm run build --prod
 ```
-
+### npm permission
+```
+sudo chown -R $USER:$GROUP ~/.npm
+sudo chown -R $USER:$GROUP ~/.config
+```
 ### https
 ```
 /etc/letsencrypt/live/adoor.world/fullchain.pem
