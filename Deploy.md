@@ -37,7 +37,7 @@ ssh -i /Users/jinsun/Desktop/adoor2020.pem ubuntu@ec2-54-237-96-51.compute-1.ama
 pip install uwsgi
 ```
 ```
-uwsgi --http :8000 -H /home/ubuntu/swpp2020-team8/backend/adoorback/swpp-env --wsgi-file /home/ubuntu/swpp2020-team8/backend/adoorback/adoorback/wsgi.py
+uwsgi --http :8000 -H /home/ubuntu/adoor_env --wsgi-file /home/ubuntu/swpp2020-team8/backend/adoorback/adoorback/wsgi.py
 ```
 
 ### nginx
